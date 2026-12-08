@@ -34,9 +34,7 @@ Predict on test data, plot actual vs. predicted prices.
 
 ## PROGRAM
 
-### Name :ANNLEE AGHAI DAVIDSON
 
-### Register Number:212225040023
 
 ```
 
